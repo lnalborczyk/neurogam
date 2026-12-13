@@ -11,7 +11,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/lnalborczyk/neurogam/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/lnalborczyk/neurogam/blob/v0.1.1/inst/CITATION)
 
 Nalborczyk L, Bürkner P (2025). “Precise temporal localisation of M/EEG
 effects with Bayesian generalised additive multilevel models.”

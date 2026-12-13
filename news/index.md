@@ -2,6 +2,8 @@
 
 ## neurogam 0.1.1
 
+CRAN release: 2026-12-12
+
 ### New features
 
 - Implementing more sensible default values for `baseline_window()` in
