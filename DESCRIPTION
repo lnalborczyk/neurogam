@@ -2,7 +2,7 @@ Package: neurogam
 Type: Package
 Title: Bayesian Generalised Additive Models for Time-Resolved Data
 Version: 0.1.1
-Date: 2026-11-17
+Date: 2026-12-13
 Authors@R:
     c(
     person(
@@ -25,7 +25,7 @@ Description: Fits Bayesian generalised additive
     visualisation of fitted effects. Designed for applications involving
     electroencephalography, magnetoencephalography, electromyography,
     pupillometry, and other time-resolved measurements. The
-    inference framework is described in Nalborczyk & Bürkner (2025)
+    inference framework is described in Nalborczyk & Bürkner (2026)
     <doi:10.1101/2025.08.29.672336>.
 License: MIT + file LICENSE
 Encoding: UTF-8

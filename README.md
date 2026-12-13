@@ -7,6 +7,10 @@
 status](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![R-CMD-check](https://github.com/lnalborczyk/neurogam/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/lnalborczyk/neurogam/actions/workflows/R-CMD-check.yaml)
 [![Codecov](https://codecov.io/gh/lnalborczyk/neurogam/branch/main/graph/badge.svg)](https://app.codecov.io/gh/lnalborczyk/neurogam)
+[![CRAN
+version](https://www.r-pkg.org/badges/version/neurogam)](https://CRAN.R-project.org/package=neurogam)
+[![CRAN
+checks](https://badges.cranchecks.info/summary/neurogam.svg)](https://cran.r-project.org/web/checks/check_results_neurogam.html)
 <!-- badges: end -->
 
 `neurogam` provides tools to analyse time-resolved effects with
@@ -26,12 +30,21 @@ The package supports three types of analysis:
 
 ## Installation
 
-Install the development version from GitHub:
+You can install the stable version of `neurogam` from CRAN:
+
+``` r
+install.packages("neurogam")
+```
+
+To install the development version from GitHub:
 
 ``` r
 if (!requireNamespace("pak") ) install.packages("pak")
 pak::pkg_install("lnalborczyk/neurogam")
 ```
+
+The full documentation, function reference, and tutorials are available
+at <https://lnalborczyk.github.io/neurogam>.
 
 ## Quick start: temporal (1D) analysis
 
@@ -321,9 +334,10 @@ results = neurogam.testing_through_time(data=long_df, threshold=10)
 
 When using `neurogam`, please cite:
 
-- Nalborczyk, L., & Bürkner, P. (2025). *Precise temporal localisation
-  of M/EEG effects with Bayesian generalised additive multilevel
-  models*. bioRxiv. <https://doi.org/10.1101/2025.08.29.672336>
+- Nalborczyk, L., & Bürkner, P. (2026). *From clusters to curves: A
+  model-based alternative to cluster-based permutation tests for the
+  analysis of time-resolved data*. bioRxiv.
+  <https://doi.org/10.1101/2025.08.29.672336>
 
 As `neurogam` builds on `brms`, please also cite the relevant
 publications:
